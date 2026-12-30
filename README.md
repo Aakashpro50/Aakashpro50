@@ -1,17 +1,23 @@
 # Hi, I'm Akash Das
 
-I'm a web developer from Jamtara, Jharkhand, building practical web apps and automation tools. I previously worked in operations at Coal India (BCCL).
+I build web tools for people who automate repetitive work. I started in operations at Coal India (BCCL) and now work with JavaScript, TypeScript, React and n8n from Jamtara, India.
 
-## Skills
+[Portfolio](https://aakashpro50.github.io/) · [LinkedIn](https://in.linkedin.com/in/akashdas50)
 
-JavaScript, TypeScript, HTML/CSS, React, and automation tools. I use AI-assisted development to turn ideas into working projects.
+## FlowBrief for n8n
 
-## Selected projects
+Handing over an automation? Drop in an n8n export to see which accounts need reconnecting, which steps are disabled and what to test. Download a Markdown checklist without uploading the workflow.
 
-- [PromptLens](https://prompt-lens-magic.lovable.app) - turns a tiny idea into four ready-to-paste AI image prompts. [Source](https://github.com/Aakashpro50/prompt-lens-magic)
-- [Portfolio](https://aakashpro50.github.io/) - my background and selected work.
-- [DigiDas](https://github.com/Aakashpro50/digidas) - a lightweight digital-products storefront.
+**[Try the example](https://aakashpro50.github.io/n8n-flowbrief/)** · [Read the code](https://github.com/Aakashpro50/Aakashpro50.github.io/tree/main/n8n-flowbrief) · [See the sample handover](https://github.com/Aakashpro50/Aakashpro50.github.io/blob/main/n8n-flowbrief/examples/handover.md)
 
-I'm moving from operations into development, bringing a practical problem-solving mindset. Looking for opportunities to keep learning and contribute to useful web projects.
+[![FlowBrief sample checklist and node inventory](https://raw.githubusercontent.com/Aakashpro50/Aakashpro50.github.io/main/n8n-flowbrief/preview.png)](https://aakashpro50.github.io/n8n-flowbrief/)
 
-[Connect with me on LinkedIn](https://in.linkedin.com/in/akashdas50)
+## More projects
+
+| Project | Try it | Source |
+| --- | --- | --- |
+| **PromptLens** | [Turn one idea into four image prompts](https://prompt-lens-magic.lovable.app/) | [TypeScript and React](https://github.com/Aakashpro50/prompt-lens-magic) |
+| **Stock Sense** | [Explore a sample price history in your browser](https://aakashpro50.github.io/stock-sense-ai/) | [JavaScript and CSV tests](https://github.com/Aakashpro50/stock-sense-ai) |
+| **DigiDas** | [Browse a multilingual digital storefront](https://aakashpro50.github.io/digidas/) | [HTML, CSS and JavaScript](https://github.com/Aakashpro50/digidas) |
+
+I’m open to web development and automation opportunities. If you use n8n, [tell me which node FlowBrief should support next](https://github.com/Aakashpro50/Aakashpro50.github.io/issues/new). Please use a made-up example and keep real workflows private.
