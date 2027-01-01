@@ -16,6 +16,12 @@ Check a webhook before a changed field quietly breaks an automation. Compare two
 
 [Generate a setup checklist](https://aakashpro50.github.io/n8n-flowbrief/) from a workflow export before handing it to a teammate. [Browse the source](https://github.com/Aakashpro50/Aakashpro50.github.io/tree/main/n8n-flowbrief).
 
+## Agentfolio · AI prompt library
+
+[Explore prompts](https://aakashpro50.github.io/agentfolio-lab/) · [Browse open-source agents](https://aakashpro50.github.io/agentfolio-lab/#open) · [Source](https://github.com/Aakashpro50/agentfolio-lab)
+
+Pick an agent, fill in a template and copy a prompt for coding, video or research. Template links leave your entries private.
+
 ## Offline tools
 
 | App | What you can do | Code |
